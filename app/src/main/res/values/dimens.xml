@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padd">20dp</dimen>
+    <dimen name="pole1">20dp</dimen>
+    <dimen name="txt_margin">20dp</dimen>
+    <dimen name="result_size">18sp</dimen>
+    <dimen name="sent_marginTop">16dp</dimen>
+</resources>
